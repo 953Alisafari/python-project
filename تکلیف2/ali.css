@@ -1,0 +1,28 @@
+#a{
+    background-color: rgb(249, 13, 13);
+    display: flex;
+    gap: 4px;
+    padding: 4px;
+}
+.a1{
+background-color: blue;
+flex-grow: 1;
+display: inline-block;
+}
+.a2{
+background-color: blue;
+flex-grow: 1;
+display: inline-block;
+}
+.a3{
+background-color: blue;
+flex-grow: 1;
+display: inline-block;
+}
+.b1{
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    background-color: blue;
+}

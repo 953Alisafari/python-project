@@ -1,0 +1,82 @@
+
+ #po{
+ display: flex;
+ justify-content: center;
+ text-decoration: none;
+ 
+  
+}
+#p1{
+   flex-grow: 1;
+     display: inline-block;
+     col
+     
+}
+#p2{
+  flex-grow: 1;
+  display:inline-block
+}
+ 
+ 
+#p3{
+  flex-grow: 1;
+   display:inline-block
+  
+ 
+}
+#p4{
+  flex-grow: 1;
+  
+   display:inline-block
+
+  
+}
+a{
+    text-decoration: none;
+    color: orangered;
+    font-size: 25px;
+    
+}
+hr{
+    border: orangered solid 2px;
+}
+.a1{
+text-align: center;
+color: orangered;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+font-size: 25px;
+}
+.a2{
+text-align: right;
+color: black;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+font-size: 15px;
+}
+.b{
+    color:orangered;
+    border-radius: 10px;
+    background-color:rgb(19, 21, 19);
+    border-right: 30px;
+    direction:rtl;
+    font-size: 50px;
+    text-align: right;
+    font-family: tahoma,sans-serif;
+    display: block;
+    padding: 10px;
+    border-right:orangered solid 10px;
+    
+}
+#aaa{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    text-align: center;
+    color: orangered;
+    background-color: blue;
+    border-radius: 50px;
+    display: ;
+    border-right: orangered solid 10px;
+    position: fixed;
+    left: 8x;
+    width: 100%;
+    
+}
